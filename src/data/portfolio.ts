@@ -39,7 +39,6 @@ export interface SkillsData {
 
 export interface ContactData {
   email: string;
-  phone: string;
   linkedin: string;
 }
 
@@ -122,7 +121,6 @@ export const skills: SkillsData = {
 };
 
 export const contact: ContactData = {
-  email: "your.email@example.com",
-  phone: "+91 XXXXX XXXXX",
-  linkedin: "https://linkedin.com/in/yourprofile",
+  email: "adityasharath213@gmail.com",
+  linkedin: "https://www.linkedin.com/in/aditya-sharath-07519229b",
 };

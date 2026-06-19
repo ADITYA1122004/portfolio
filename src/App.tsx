@@ -9,6 +9,7 @@ import { Projects } from "./components/Projects";
 import { Education } from "./components/Education";
 import { Skills } from "./components/Skills";
 import { Contact } from "./components/Contact";
+import OrbitImages from "./components/OrbitImages";
 
 function ParallaxBackground(): React.ReactElement {
   const ref = useRef<HTMLDivElement>(null);
@@ -59,6 +60,30 @@ function App(): React.ReactElement {
         <Timeline />
         <Projects />
         <Education />
+        <div className="relative w-full h-[400px] flex items-center justify-center overflow-hidden my-20">
+          <OrbitImages
+            images={[
+              "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+              "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+              "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+              "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+              "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg",
+              "https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg",
+            ]}
+            shape="ellipse"
+            radiusX={340}
+            radiusY={80}
+            rotation={-8}
+            duration={30}
+            itemSize={80}
+            responsive={true}
+            radius={160}
+            direction="normal"
+            fill
+            showPath
+            paused={false}
+          />
+        </div>
         <Skills />
         <Contact />
       </main>

@@ -9,9 +9,6 @@
 }
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
   body {
     @apply bg-zinc-950 text-zinc-100 antialiased;
     font-feature-settings: "rlig" 1, "calt" 1;
@@ -132,6 +129,7 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
     @apply bg-background text-foreground;
   }
